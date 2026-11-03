@@ -69,3 +69,5 @@ node scripts/check.mjs
 ```
 
 The content checker validates IDs, lesson references, quizzes, resource URLs, site assets, and the committed progress schema. Browser checks should additionally cover navigation, search, quiz feedback, local persistence, export/import, and mobile layout.
+
+With Chrome or Edge installed on Windows, run `node scripts/browser-check.mjs` for those functional checks. It uses an isolated browser profile, serves the app under a project subpath, and saves desktop/mobile screenshots in the ignored `.local/` directory. Set `CHROME_PATH` to use another browser installation.
