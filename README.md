@@ -9,12 +9,19 @@
 README.md               this file
 PROGRESS.md             tracker for every problem (status, date, revisit)
 COMPLEXITY.md           Big-O cheatsheet: Python operations and common traps
-_templates/problem.py   template for every new problem file
+_templates/module_template.ipynb   starting notebook for each new module
 01_arrays_hashing/      ← current module
   PATTERNS.md           patterns, recognition cues, drills
-  pNN_name.py           one file per problem (notes + solution + tests)
+  arrays_hashing.ipynb  ALL problems for the module: problem, notes, solution, tests
 02_two_pointers/ ... 14_bit_math/   later modules (placeholders)
 ```
+
+## Setup (one time)
+
+```
+pip install ipykernel
+```
+Open the `.ipynb` in VS Code and choose your Python 3.12 interpreter as the kernel (top right of the notebook).
 
 ## Module order
 
@@ -37,9 +44,9 @@ _templates/problem.py   template for every new problem file
 
 ## How to work each problem
 
-1. Open the file and read the problem.
-2. **Fill in the 6 notes before coding:** cue, pattern, brute force, optimized idea, time/space, edge cases.
-3. Write the solution and run the file: `python 01_arrays_hashing/p01_contains_duplicate.py`
+1. Open the module notebook (for example `01_arrays_hashing/arrays_hashing.ipynb`) and jump to the problem from the Index.
+2. **Fill in the 📝 Notes cell before coding:** cue, pattern, brute force, optimized idea, time/space, edge cases.
+3. Write your solution in the Solution cell, then run the Tests cell (`Shift+Enter`).
 4. Submit on LeetCode, then update `PROGRESS.md`.
 5. Revisit the problem after 3 days and again after 7. Re-solve it from a blank file without looking.
 
